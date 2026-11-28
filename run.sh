@@ -25,6 +25,11 @@ case "${1:-}" in
     export PYOPENGL_PLATFORM="${PYOPENGL_PLATFORM:-egl}"
     exec "$python_bin" "$project_dir/scripts/run_recorded_stages.py" "$@"
     ;;
+  strap-lift)
+    shift
+    export PYOPENGL_PLATFORM="${PYOPENGL_PLATFORM:-egl}"
+    exec "$python_bin" "$project_dir/scripts/run_strap_lift.py" "$@"
+    ;;
   *)
     show_viewer=0
     forward_args=()

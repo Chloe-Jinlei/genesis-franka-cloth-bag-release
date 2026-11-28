@@ -1,0 +1,12 @@
+{
+  "repository": "Chloe-Jinlei/genesis-franka-cloth-bag-release",
+  "tag": "v1.1.0-strap-lift",
+  "evidence": {
+    "file": "strap-lift-stage21-evidence.tar.gz",
+    "bytes": 30352924,
+    "sha256": "dcc42f7436576957e131fe2ad2f357f58053b9fcea976da0faf50c79d8f0cc90",
+    "archive_root": "teddy_bag_flat_start/runs/final_stage_21"
+  },
+  "source_checkpoint_release": "v1.0.0-direct-release",
+  "scope": "Completed stage21 native state, actual recordings, commands, error history, and independent audit"
+}

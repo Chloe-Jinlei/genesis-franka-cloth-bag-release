@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "description": "Actual stage21 command order, including observed initial closure force stop and explicit stationary recovery. No teddy containment gate.",
+  "source_native_checkpoint": "teddy_bag_flat_start/runs/final_stage_20",
+  "free_strap": "handle_back",
+  "strap_row": 24,
+  "commands": [
+    {
+      "type": "move",
+      "name": "withdraw_after_teddy_release",
+      "right_tcp": [
+        -0.15337823705638837,
+        -0.2143311039102424,
+        1.1570987477803716
+      ],
+      "rotation_xyzw": [
+        0.7572378926375454,
+        -0.5292635769342797,
+        -0.3136901573335786,
+        -0.21924717849180128
+      ],
+      "duration": 1.6
+    },
+    {
+      "type": "move",
+      "name": "approach_hanging_strap",
+      "right_tcp": [
+        -0.036313308782186665,
+        -0.2482327679151059,
+        0.8706744066655494
+      ],
+      "rotation_xyzw": [
+        0.9164948535934708,
+        -0.2622282054579938,
+        -0.297928276656344,
+        -0.05012278491408372
+      ],
+      "duration": 2.876377555792031
+    },
+    {
+      "type": "move",
+      "name": "approach_hanging_strap",
+      "right_tcp": [
+        -0.06437542327966599,
+        -0.23489837835947253,
+        0.8256178742318251
+      ],
+      "rotation_xyzw": [
+        0.9159245072516623,
+        -0.26378646839599895,
+        -0.2989182761639284,
+        -0.04633422365974926
+      ],
+      "duration": 0.7
+    },
+    {
+      "type": "close_strap",
+      "name": "pinch_hanging_strap",
+      "duration": 0.6,
+      "expected_error": "Individual right finger IPC force exceeded engineering trial limit"
+    },
+    {
+      "type": "resume"
+    },
+    {
+      "type": "hold",
+      "name": "settle_strap_contact",
+      "duration": 0.15
+    },
+    {
+      "type": "close_strap",
+      "name": "finish_gentle_strap_closure",
+      "duration": 0.8
+    },
+    {
+      "type": "move",
+      "name": "lift_hanging_strap",
+      "right_tcp": [
+        -0.06437542327271242,
+        -0.23489837835875382,
+        0.9756178742571309
+      ],
+      "rotation_xyzw": [
+        0.9159245072642218,
+        -0.2637864684013333,
+        -0.2989182761069195,
+        -0.04633422374889238
+      ],
+      "duration": 1.5
+    },
+    {
+      "type": "hold",
+      "name": "hold_lifted_strap",
+      "duration": 0.25
+    },
+    {
+      "type": "finish_strap_lift",
+      "name": "strap_lift_final",
+      "minimum_rise_m": 0.12
+    }
+  ]
+}

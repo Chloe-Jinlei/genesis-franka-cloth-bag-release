@@ -1,0 +1,267 @@
+{
+  "created_at_utc": "2026-11-28T20:21:41.574191+00:00",
+  "scope": "Original recorded full process followed by the completed native strap-lift segment",
+  "output": {
+    "file": "media/full-process-with-strap-lift.mp4",
+    "sha256": "edf3867d18e6e2c26b0cf06463986659c64daff27643bc41e88fd7526bbdf33a",
+    "bytes": 1990794,
+    "frames": 1337,
+    "duration_s": 66.85,
+    "fps": 20,
+    "size_px": [
+      960,
+      720
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "width": 960,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "time_base": "1/10240",
+      "start_time": "0.000000",
+      "duration": "66.850000",
+      "nb_frames": "1337",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc60.31.102 libx264"
+      }
+    }
+  },
+  "source_videos": [
+    {
+      "file": "media/full-process.mp4",
+      "sha256": "e6654fea3f0bc0e960366ef2c38e81c6d8358edb0a59b49125f8d003c24fc10d",
+      "bytes": 1656281,
+      "frames": 1152,
+      "duration_s": 57.6,
+      "fps": 20,
+      "size_px": [
+        960,
+        720
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "width": 960,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "r_frame_rate": "20/1",
+        "avg_frame_rate": "20/1",
+        "time_base": "1/10240",
+        "start_time": "0.000000",
+        "duration": "57.600000",
+        "nb_frames": "1152",
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc60.31.102 libx264"
+        }
+      }
+    },
+    {
+      "file": "teddy_bag_flat_start/runs/final_stage_21/final_stage.mp4",
+      "sha256": "3fc77fbf6b2b932d94ddd278eaeaddc4c7385eccf0a78e352e4809e52dadb520",
+      "bytes": 334597,
+      "frames": 185,
+      "duration_s": 9.25,
+      "fps": 20,
+      "size_px": [
+        960,
+        720
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "width": 960,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "r_frame_rate": "20/1",
+        "avg_frame_rate": "20/1",
+        "time_base": "1/10240",
+        "start_time": "0.000000",
+        "duration": "9.250000",
+        "nb_frames": "185",
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.3.100 libx264"
+        }
+      }
+    }
+  ],
+  "boundary": {
+    "first_appended_frame_zero_based": 1152,
+    "video_time_s": 57.6,
+    "run": "teddy_bag_flat_start/runs/final_stage_21",
+    "native_checkpoint_source_frame": 1982,
+    "whole_scene_exact_continuation": false
+  },
+  "processing": {
+    "video_stream_copy": true,
+    "reencoded": false,
+    "speed_change": false,
+    "synthetic_frames_added": 0,
+    "source_frames_dropped": 0,
+    "decoded_frame_order_and_hashes_verified": true,
+    "duplicate_boundary_frames_removed": false,
+    "source_hashes_stable": true,
+    "source_videos_finalized_and_fully_decoded": true
+  },
+  "recording_closure_checks": {
+    "before_assembly": [
+      {
+        "file": "media/full-process.mp4",
+        "method": "explicit_recorder_exit_plus_accessible_fd_scan",
+        "completed_recorder_pid": 374118,
+        "recorder_pid_absent": true,
+        "accessible_writable_source_fds": 0,
+        "uninspectable_current_user_pids": [
+          2433,
+          2436,
+          57450
+        ],
+        "all_current_user_process_fds_inspected": false,
+        "limitation": "Other inaccessible processes were not certified writer-free; source finalization, hashes and all decoded frames are verified separately."
+      },
+      {
+        "file": "teddy_bag_flat_start/runs/final_stage_21/final_stage.mp4",
+        "method": "explicit_recorder_exit_plus_accessible_fd_scan",
+        "completed_recorder_pid": 374118,
+        "recorder_pid_absent": true,
+        "accessible_writable_source_fds": 0,
+        "uninspectable_current_user_pids": [
+          2433,
+          2436,
+          57450
+        ],
+        "all_current_user_process_fds_inspected": false,
+        "limitation": "Other inaccessible processes were not certified writer-free; source finalization, hashes and all decoded frames are verified separately."
+      }
+    ],
+    "after_assembly": [
+      {
+        "file": "media/full-process.mp4",
+        "method": "explicit_recorder_exit_plus_accessible_fd_scan",
+        "completed_recorder_pid": 374118,
+        "recorder_pid_absent": true,
+        "accessible_writable_source_fds": 0,
+        "uninspectable_current_user_pids": [
+          2433,
+          2436,
+          57450
+        ],
+        "all_current_user_process_fds_inspected": false,
+        "limitation": "Other inaccessible processes were not certified writer-free; source finalization, hashes and all decoded frames are verified separately."
+      },
+      {
+        "file": "teddy_bag_flat_start/runs/final_stage_21/final_stage.mp4",
+        "method": "explicit_recorder_exit_plus_accessible_fd_scan",
+        "completed_recorder_pid": 374118,
+        "recorder_pid_absent": true,
+        "accessible_writable_source_fds": 0,
+        "uninspectable_current_user_pids": [
+          2433,
+          2436,
+          57450
+        ],
+        "all_current_user_process_fds_inspected": false,
+        "limitation": "Other inaccessible processes were not certified writer-free; source finalization, hashes and all decoded frames are verified separately."
+      }
+    ]
+  },
+  "source_stage_status": {
+    "file": "teddy_bag_flat_start/runs/final_stage_21/status.json",
+    "sha256": "e738d73eb4db9befdcef2deb20d085f7d4dcad801058954c44418e71a229db8d",
+    "status": "strap_lift_completed",
+    "strap_lift_completed": true,
+    "selected_material_rise_m": 0.1499754252565939,
+    "local_simulation_duration_s": 8.534999999999934,
+    "right_strap_contact_retained": true,
+    "left_arm_command_unchanged": true,
+    "native_recovery": "copied_native_ipc_checkpoint_recovery"
+  },
+  "native_recovery_limitations": "Native IPC soft solver history is recovered from the saved checkpoint. Genesis rigid solver warmstart, prior coupling aim/force buffers, and nonsaved sensor buffers are rebuilt; exact whole-scene continuation is not certified. The existing prefix already contains recorded recovery boundaries.",
+  "whole_scene_exact_continuation": false,
+  "teddy_placement_success_assessed": false,
+  "timing_note": "Source 20 fps presentation timing is unchanged, including original restart/phase-end captures; video duration can differ from simulated elapsed time.",
+  "original_prefix_provenance": {
+    "file": "workflow.json",
+    "sha256": "2b1e63ae2af3ec00153619deb21797b803bca4980a9d2ccdf9ac46942155b795"
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "status": "strap_lift_completed",
+  "requested_action": "right_arm_regrasp_hanging_back_strap_and_lift",
+  "source_release_completed": true,
+  "release_action_completed": true,
+  "time_s": 8.534999999999934,
+  "free_strap": "handle_back",
+  "free_strap_row": 24,
+  "free_strap_material_indices": [
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048
+  ],
+  "prior_scene_and_material_parameters_unchanged": true,
+  "strap_lift_completed": true,
+  "selected_material_rise_m": 0.1499754252565939,
+  "right_strap_contact_retained": true,
+  "left_arm_command_unchanged": true,
+  "teddy_placement_success_assessed": false,
+  "engineering_contact_limits": {
+    "max_net_force_n": 8.0,
+    "max_tcp_torque_nm": 0.3,
+    "max_finger_force_n": 8.0,
+    "minimum_left_opening_reaction_n": 0.1
+  },
+  "right_finger_force_limit_for_cloth_n": 4.0,
+  "events": [
+    {
+      "name": "withdraw_after_teddy_release",
+      "command": {
+        "type": "move",
+        "name": "withdraw_after_teddy_release",
+        "right_tcp": [
+          -0.15337823705638837,
+          -0.2143311039102424,
+          1.1570987477803716
+        ],
+        "rotation_xyzw": [
+          0.7572378926375454,
+          -0.5292635769342797,
+          -0.3136901573335786,
+          -0.21924717849180128
+        ],
+        "duration": 1.6
+      },
+      "start": 0.0,
+      "duration": 1.6719171799568553,
+      "end": 1.6749999999999863,
+      "error": null
+    },
+    {
+      "name": "approach_hanging_strap",
+      "command": {
+        "type": "move",
+        "name": "approach_hanging_strap",
+        "right_tcp": [
+          -0.036313308782186665,
+          -0.2482327679151059,
+          0.8706744066655494
+        ],
+        "rotation_xyzw": [
+          0.9164948535934708,
+          -0.2622282054579938,
+          -0.297928276656344,
+          -0.05012278491408372
+        ],
+        "duration": 2.876377555792031
+      },
+      "start": 1.6749999999999863,
+      "duration": 2.882130310903615,
+      "end": 4.559999999999925,
+      "error": null
+    },
+    {
+      "name": "approach_hanging_strap",
+      "command": {
+        "type": "move",
+        "name": "approach_hanging_strap",
+        "right_tcp": [
+          -0.06437542327966599,
+          -0.23489837835947253,
+          0.8256178742318251
+        ],
+        "rotation_xyzw": [
+          0.9159245072516623,
+          -0.26378646839599895,
+          -0.2989182761639284,
+          -0.04633422365974926
+        ],
+        "duration": 0.7
+      },
+      "start": 4.559999999999925,
+      "duration": 0.756512698040005,
+      "end": 5.319999999999909,
+      "error": null
+    },
+    {
+      "name": "pinch_hanging_strap",
+      "command": {
+        "type": "close_strap",
+        "name": "pinch_hanging_strap",
+        "duration": 0.6
+      },
+      "start": 5.319999999999909,
+      "duration": 0.6,
+      "end": 5.829999999999898,
+      "error": "Individual right finger IPC force exceeded engineering trial limit"
+    },
+    {
+      "name": "settle_strap_contact",
+      "command": {
+        "type": "hold",
+        "name": "settle_strap_contact",
+        "duration": 0.15
+      },
+      "start": 5.829999999999898,
+      "duration": 0.15,
+      "end": 5.979999999999895,
+      "error": null
+    },
+    {
+      "name": "finish_gentle_strap_closure",
+      "command": {
+        "type": "close_strap",
+        "name": "finish_gentle_strap_closure",
+        "duration": 0.8
+      },
+      "start": 5.979999999999895,
+      "duration": 0.8,
+      "end": 6.779999999999878,
+      "error": null
+    },
+    {
+      "name": "lift_hanging_strap",
+      "command": {
+        "type": "move",
+        "name": "lift_hanging_strap",
+        "right_tcp": [
+          -0.06437542327271242,
+          -0.23489837835875382,
+          0.9756178742571309
+        ],
+        "rotation_xyzw": [
+          0.9159245072642218,
+          -0.2637864684013333,
+          -0.2989182761069195,
+          -0.04633422374889238
+        ],
+        "duration": 1.5
+      },
+      "start": 6.779999999999878,
+      "duration": 1.5030000000000001,
+      "end": 8.284999999999895,
+      "error": null
+    },
+    {
+      "name": "hold_lifted_strap",
+      "command": {
+        "type": "hold",
+        "name": "hold_lifted_strap",
+        "duration": 0.25
+      },
+      "start": 8.284999999999895,
+      "duration": 0.25,
+      "end": 8.534999999999934,
+      "error": null
+    }
+  ],
+  "strap_closure": {
+    "time_s": 6.779999999999878,
+    "material_distance_m": 0.0007080435876962341,
+    "right_opening_reaction_n": [
+      4.052576416362868,
+      4.051994420513244
+    ],
+    "actual_finger_q_m": [
+      0.0011929512536284082,
+      0.0011929407266618151
+    ],
+    "selected_patch_between_actual_pads": true,
+    "patch_in_hand_frame_m": [
+      [
+        0.005109183679636474,
+        -3.853451131291862e-06,
+        -0.011812503876896521
+      ],
+      [
+        0.004227148720392223,
+        1.8677299665170143e-06,
+        -0.009473579976608807
+      ],
+      [
+        0.003345057456625278,
+        2.5962950092408437e-06,
+        -0.0071346210011392725
+      ],
+      [
+        0.001580590671108324,
+        2.29448986126569e-06,
+        -0.0024566268595483383
+      ],
+      [
+        0.0006982119185955182,
+        8.17580813231447e-07,
+        -0.00011758048465002254
+      ],
+      [
+        -0.0001842312432607933,
+        1.350852539146912e-06,
+        0.0022214885550085905
+      ],
+      [
+        -0.0019492943417274784,
+        2.0925925767746238e-06,
+        0.006899661905489364
+      ],
+      [
+        -0.0028318580481609124,
+        1.1862109241869764e-06,
+        0.009238766523066997
+      ],
+      [
+        -0.003714407537546062,
+        1.1825313102847747e-05,
+        0.011577875482173922
+      ]
+    ]
+  },
+  "whole_scene_exact_continuation": false,
+  "command_manifest": "workflow/strap-lift-commands.json",
+  "recorded_guard_pause_preserved": true,
+  "independent_final_audit": {
+    "audit_passed": true,
+    "scope": "Requested same-right-arm physical free-strap grasp and lift after recorded release. Does not validate teddy containment. Contact forces are recorded IPC soft-coupling reactions, not external hardware measurements.",
+    "status": "strap_lift_completed",
+    "time_s": 8.534999999999934,
+    "selected_material_ids": [
+      2040,
+      2041,
+      2042,
+      2043,
+      2044,
+      2045,
+      2046,
+      2047,
+      2048
+    ],
+    "selected_material_row": 24,
+    "same_material_patch_rise_m": 0.1499754252565939,
+    "reference_center_m": [
+      -0.06383888471553732,
+      -0.2352467352482209,
+      0.8253147089363058
+    ],
+    "final_center_m": [
+      -0.06382519607573876,
+      -0.23525248727639866,
+      0.9752901341928997
+    ],
+    "grip_geometry": {
+      "sampled_state_count": 45,
+      "sample_time_range_s": [
+        6.779999999999878,
+        8.534999999999934
+      ],
+      "pad_half_width_and_height_m": 0.0085,
+      "asymmetric_center_gap_rule": "-actual_q2 <= hand_local_y <= actual_q1",
+      "shell_radius_allowance_m": 0.0003,
+      "shell_intersects_gap_rule": "-actual_q2 - shell <= local_y <= actual_q1 + shell",
+      "entire_shell_rule": "-actual_q2 + shell <= local_y <= actual_q1 - shell",
+      "all_saved_grasp_lift_states_have_selected_node_inside_exact_gap": true,
+      "all_saved_grasp_lift_states_have_selected_node_entire_shell_inside_gap": true,
+      "minimum_selected_nodes_inside_exact_gap": 5,
+      "maximum_nearest_material_distance_m": 0.0014057198131848289,
+      "maximum_fk_vs_saved_tcp_error_m": 9.547474234992618e-16,
+      "per_step_grasp_trace_count": 352,
+      "per_step_max_nearest_material_distance_m": 0.0014057367424876114,
+      "final": {
+        "time_s": 8.534999999999934,
+        "center_inside_exact_asymmetric_gap_count": 5,
+        "shell_intersects_gap_count": 5,
+        "entire_shell_inside_gap_count": 5,
+        "finger_q_m": [
+          0.0011946052298390996,
+          0.0011952906581328482
+        ],
+        "actual_gap_bounds_y_m": [
+          -0.0011952906581328482,
+          0.0011946052298390996
+        ],
+        "patch_center_m": [
+          -0.06382519607573876,
+          -0.23525248727639866,
+          0.9752901341928997
+        ],
+        "min_patch_distance_m": 0.0007267336023400903,
+        "fk_vs_saved_tcp_error_m": 6.4796043696850615e-16
+      }
+    },
+    "left_arm": {
+      "final_command_bitwise_equal_to_stage20": true,
+      "maximum_sampled_actual_arm_joint_change_from_stage21_initial_rad": 0.0001121366862804063,
+      "maximum_sampled_actual_tcp_displacement_m": 9.948025842680829e-05,
+      "controller_reports_per_step_left_command_invariant": true,
+      "limitation": "Per-step command vectors are not stored; independent bitwise comparison covers initial/final commands, with sampled actual motion and controller invariant reporting."
+    },
+    "grasp_lift_forces": {
+      "sample_count": 352,
+      "right_finger_force_peak_n": 4.184970474008318,
+      "right_net_force_peak_n": 0.8057640897236794,
+      "right_tcp_torque_peak_nm": 0.00615435368565844,
+      "right_opening_reaction_min_n": 3.720952814318899,
+      "left_opening_reaction_min_n": 1.3402615012964931,
+      "stop_reasons": []
+    },
+    "grasp_lift_soft_metrics": {
+      "sample_count": 352,
+      "all_finite": true,
+      "minimum_tetra_volume_ratio": 0.907981830092665,
+      "maximum_table_penetration_m": 0.0,
+      "maximum_cloth_edge_stretch_ratio": 1.0246012848137176
+    },
+    "whole_append_soft_metrics": {
+      "sample_count": 1707,
+      "all_finite": true,
+      "minimum_tetra_volume_ratio": 0.47981008158916233,
+      "maximum_table_penetration_m": 0.0,
+      "maximum_cloth_edge_stretch_ratio": 1.0529240327092824
+    },
+    "whole_append_force_history": {
+      "sample_count": 1707,
+      "right_finger_force_peak_n": 8.80314956971458,
+      "right_net_force_peak_n": 0.8057640897236794,
+      "right_tcp_torque_peak_nm": 0.01868111086895093,
+      "right_opening_reaction_min_n": -0.20492559237612284,
+      "left_opening_reaction_min_n": 1.3402615012964931,
+      "stop_reasons": [
+        {
+          "time_s": 5.829999999999898,
+          "reason": "Individual right finger IPC force exceeded engineering trial limit"
+        }
+      ]
+    },
+    "independently_recomputed_final_soft_metrics": {
+      "all_saved_soft_positions_finite": true,
+      "minimum_tetra_volume_ratio": 0.9120924837672282,
+      "inverted_or_zero_tetrahedron_count": 0,
+      "maximum_cloth_edge_stretch_ratio": 1.023502582135385,
+      "bag_and_bear_table_penetration_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "prior_paused_attempts": [
+      {
+        "name": "pinch_hanging_strap",
+        "command": {
+          "type": "close_strap",
+          "name": "pinch_hanging_strap",
+          "duration": 0.6
+        },
+        "start": 5.319999999999909,
+        "duration": 0.6,
+        "end": 5.829999999999898,
+        "error": "Individual right finger IPC force exceeded engineering trial limit"
+      }
+    ],
+    "sampling_limit": "Pad occupancy checked at saved video-state samples (~20Hz); proximity/force and strain records cover every5ms native step. No assertion of continuous exact pad occupancy between saved states."
+  }
+}
